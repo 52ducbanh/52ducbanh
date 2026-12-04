@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="232" viewBox="0 0 840 232" role="img" aria-labelledby="title description">
+  <title id="title">Alex Tran — Applied AI &amp; Software Engineering</title>
+  <desc id="description">A teal signal travels through a network of nodes on a deep navy background.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#10172a"/>
+      <stop offset="1" stop-color="#142839"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="51%" r="59%">
+      <stop stop-color="#2dd4bf" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#93b8ce" stroke-opacity=".17"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop offset=".42" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="grid-mask">
+      <rect width="840" height="232" fill="url(#grid-fade)"/>
+    </mask>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="838" height="230" rx="19"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes trace-in {
+      from { stroke-dashoffset: 1; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes node-in {
+      from { opacity: .22; }
+      to { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: trace-in 1.65s ease-out .12s both; }
+      .signal-end { animation: node-in .55s ease-out 1.55s both; }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="840" height="232" fill="url(#background)"/>
+    <rect width="840" height="232" fill="url(#glow)"/>
+    <rect width="840" height="232" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <path d="M54 62h39" stroke="#5eead4" stroke-width="4" stroke-linecap="round"/>
+    <g font-family="system-ui, Segoe UI, sans-serif">
+      <text x="49" y="127" fill="#f3f8ff" font-size="67" font-weight="700" letter-spacing="-2">Alex Tran</text>
+      <text x="53" y="169" fill="#c1d9e8" font-size="26" font-weight="500">Applied AI &amp; Software Engineering</text>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M552 80h36l26 36h49l39-48h78m-243 48h77m0 0-26 40h-37m112-40 39 48h79m-79 0 28 26h30m-58-122 28-25h31" stroke="#7294a9" stroke-opacity=".55" stroke-width="1.6"/>
+      <path d="M537 116h126l39-48h78" pathLength="1" class="signal" stroke="#5eead4" stroke-width="2.5" stroke-dasharray="1 1"/>
+    </g>
+    <g fill="#182d42" stroke="#88a7b7" stroke-width="1.5">
+      <circle cx="552" cy="80" r="4"/>
+      <circle cx="551" cy="156" r="4"/>
+      <circle cx="781" cy="164" r="4"/>
+      <circle cx="760" cy="190" r="3.5"/>
+      <circle cx="761" cy="43" r="3.5"/>
+    </g>
+    <g fill="#85f0db">
+      <circle cx="537" cy="116" r="4"/>
+      <circle cx="614" cy="116" r="4"/>
+      <circle cx="663" cy="116" r="5"/>
+      <circle cx="702" cy="68" r="4"/>
+      <g class="signal-end">
+        <circle cx="780" cy="68" r="13" fill="#5eead4" opacity=".18"/>
+        <circle cx="780" cy="68" r="5.5"/>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="838" height="230" rx="19" fill="none" stroke="#3d596e"/>
+</svg>

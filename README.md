@@ -1,31 +1,35 @@
-# ![Alex Tran — Applied AI & Software Engineering](./profile-banner.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-neofetch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-neofetch-light.svg" />
+    <img src="./profile-neofetch-dark.svg" alt="alex@52ducbanh — Neofetch Profile Card" width="100%" />
+  </picture>
+</p>
 
-I'm an IT student at VNU-UET in Hanoi. I build AI-powered tools, web applications, and real-time systems.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,nodejs,postgres,mysql,mongodb&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,nodejs,postgres,mysql,mongodb&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,js,py,java,nodejs,postgres,mysql,mongodb&theme=dark" height="40" alt="Languages and Databases" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,nestjs,fastapi,express&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,nestjs,fastapi,express&theme=light" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,nestjs,fastapi,express&theme=dark" height="40" alt="Frameworks and Libraries" />
+  </picture>
+</p>
 
-[Portfolio](https://52ducbanh.github.io/Project-1-Portfolio-Website/) · [LinkedIn](https://www.linkedin.com/in/vu-duc-tran-4320833b9)
+<p align="center">
+  <strong>AI &amp; Tools:</strong>
+  <code>Gemini API</code> · <code>OpenAI API</code> · <code>LangChain4j</code> · <code>OpenCV</code> · <code>MediaPipe</code> · <code>Docker</code> · <code>Socket.IO</code>
+</p>
 
-## Featured projects
+## Selected Projects
 
-### AI English Teaching Assistant
-
-A lesson-planning app that uses Gemini to generate vocabulary, questions, and teaching materials for a selected grade and lesson. Built with React and NestJS.
-
-[Source code and setup](https://github.com/52ducbanh/ai-english-teaching-assistant)
-
-### Hand Slide Controller
-
-A Python tool that uses webcam hand tracking to switch slides or black out a presentation with a gesture.
-
-[Source code](https://github.com/52ducbanh/hand-slide-controller) · [Screenshot](https://github.com/52ducbanh/hand-slide-controller/blob/main/assets/demo.png)
-
-### STARPRINT
-
-A student club web experience with five mini-games and a personalized result card. Built with React, NestJS, Socket.IO, and PostgreSQL.
-
-[Live demo](https://5-star-student-club-platform-client.vercel.app/starprint) · [Source code](https://github.com/52ducbanh/5-star-student-club-platform)
-
-### BidMaster · Online Auction System
-
-A Java desktop application with live bidding over sockets. I led the student team that built it.
-
-[Video demo](https://www.youtube.com/watch?v=51rDGqMxa3A&t=23s) · [Source code](https://github.com/Raumania/Group-7-Project-Online-Auction-System)
+| Project | Summary | Links |
+| :--- | :--- | :--- |
+| **AI English Teaching Assistant** | Gemini lesson-planning app (`React` · `NestJS` · `TypeORM` · `MySQL`) | [Source](https://github.com/52ducbanh/ai-english-teaching-assistant) |
+| **Hand Slide Controller** | Webcam hand-gesture slide tool (`Python` · `OpenCV` · `MediaPipe`) | [Source](https://github.com/52ducbanh/hand-slide-controller) · [Shot](https://github.com/52ducbanh/hand-slide-controller/blob/main/assets/demo.png) |
+| **STARPRINT** | 5 mini-games + 3D result card (`React` · `Three.js` · `Socket.IO` · `PostgreSQL`) | [Demo](https://5-star-student-club-platform-client.vercel.app/starprint) · [Source](https://github.com/52ducbanh/5-star-student-club-platform) |
+| **BidMaster Auction** | Live socket bidding desktop app (`JavaFX` · `LangChain4j` · `Ollama4j`) | [Video](https://www.youtube.com/watch?v=51rDGqMxa3A&t=23s) · [Source](https://github.com/Raumania/Group-7-Project-Online-Auction-System) |

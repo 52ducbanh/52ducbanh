@@ -8,15 +8,15 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,nodejs,postgres,mysql,mongodb&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,nodejs,postgres,mysql,mongodb&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,js,py,java,nodejs,postgres,mysql,mongodb&theme=dark" height="40" alt="Languages and Databases" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Cnodejs%2Cpostgres%2Cmysql%2Cmongodb&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Cnodejs%2Cpostgres%2Cmysql%2Cmongodb&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Cnodejs%2Cpostgres%2Cmysql%2Cmongodb&theme=dark" height="40" alt="Languages and Databases" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,nestjs,fastapi,express&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,nestjs,fastapi,express&theme=light" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,nestjs,fastapi,express&theme=dark" height="40" alt="Frameworks and Libraries" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cthreejs%2Cnestjs%2Cfastapi%2Cexpress&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cthreejs%2Cnestjs%2Cfastapi%2Cexpress&theme=light" />
+    <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cthreejs%2Cnestjs%2Cfastapi%2Cexpress&theme=dark" height="40" alt="Frameworks and Libraries" />
   </picture>
 </p>
 
